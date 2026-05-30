@@ -1,0 +1,14 @@
+CREATE DATABASE prueba;
+USE prueba;
+
+CREATE TABLE usuarios(
+ ID INT AUTO_INCREMENT NOT NULL PRIMARY KEY,
+ Usuario VARCHAR(100) NOT NULL,
+ Pass VARCHAR(100) NOT NULL
+);
+
+INSERT INTO USUARIOS (Usuario, Pass) VALUES ('root', '123');
+INSERT INTO USUARIOS (Usuario, Pass) VALUES ('sara', '12345');
+
+SELECT * FROM usuarios;
+
